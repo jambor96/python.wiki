@@ -118,10 +118,10 @@ print(k)
 </details>
 
 ### Suppose B is a subclass of A, to invoke the __init__ method in A from B, what is the line of code you should write?
-- [ ] A.__init__(self)
-- [ ] B.__init__(self)
-- [ ] A.__init__(B)
-- [ ] B.__init__(A)
+- [ ] A.\__init__(self)
+- [ ] B.\__init__(self)
+- [ ] A.\__init__(B)
+- [ ] B.\__init__(A)
 <details class="printElement">
   <summary>Click to View Answer</summary>
   <div style="background-color: #007BFF; color: white; padding: 10px; border-radius: 5px; text-align: center;">
